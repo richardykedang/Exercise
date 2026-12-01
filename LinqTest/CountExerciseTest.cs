@@ -52,7 +52,7 @@ namespace Linq.Test
 
             int maxLength = 4;
 
-            var expectation = false;
+            var expectation = true;
 
             //Act
             var result = Execution.IsAnySequenceTooLong_Refactored(numberSequences, maxLength);

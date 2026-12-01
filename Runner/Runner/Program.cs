@@ -21,6 +21,7 @@ switch (Console.ReadLine())
                 Console.WriteLine("=== Array and Strings ===");
                 Console.WriteLine("1. Merge String Alternately (PI1678)");
                 Console.WriteLine("2. Greatest Common Divisor of Strings (P1071)");
+                Console.WriteLine("3. Move Zero To Last");
                 Console.Write("Pilih soal: ");
                 switch (Console.ReadLine())
                 {
@@ -39,6 +40,13 @@ switch (Console.ReadLine())
 
                         string gcdResult = gcdString.GcdOfStrings(str1, str2);
                         Console.WriteLine($"Hasil GCD String: {gcdResult}");
+                        break;
+
+                    case "3":
+                        var moveZero = new MoveZeroToLast();
+                        int[] number = [0, 1, 0, 3, 12];
+                        int[] results = moveZero.MoveZeroes(number);
+                        Console.WriteLine($"Hasil move zero to last: {string.Join(",", results)}");
                         break;
 
                     default:
